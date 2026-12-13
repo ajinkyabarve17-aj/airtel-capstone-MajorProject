@@ -1,0 +1,4 @@
+max_attempts,accepted,rejected,mean_attempts,prompt_chars
+1,230,70,1.0,151169
+2,293,7,1.2333,194962
+3,293,7,1.2567,199615
