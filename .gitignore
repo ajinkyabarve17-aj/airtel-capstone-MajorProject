@@ -8,3 +8,4 @@ __pycache__/
 *.pdf
 .venv/
 .DS_Store
+.Rhistory
